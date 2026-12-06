@@ -1,0 +1,8 @@
+/.env
+__pycache__/
+cookies/
+temp/
+e-main/
+.notify_sent
+chromedriver
+chromedriver.exe
